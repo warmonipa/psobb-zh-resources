@@ -1,3 +1,4 @@
-Chinese resources maintained by warmonipa/psobb-localization.
+Chinese resources maintained by the PSO Localization project (pso-localization).
 Phantasy Star Online / PSO Blue Burst original game assets belong to SEGA.
+The character creation labels use Ephinea's English resource edited by Jade DaBain.
 Six files are distributed unchanged with distinct Chinese resource filenames.
